@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AtkFirma tarjoaa luotettavan teknisen avun ja tietokonepalvelut."
+    />
+    <title>AtkFirma - Tietotekniikkaa yksinkertaisesti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="AtkFirma etusivu">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span>AtkFirma</span>
+        </a>
+
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Avaa valikko</span>
+        </button>
+
+        <nav id="main-menu" class="nav-links" aria-label="Paanavigaatio">
+          <a href="#palvelut">Palvelut</a>
+          <a href="#tietoa">Tietoa</a>
+          <a class="nav-button" href="#yhteys">Ota yhteyttä</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Tietotekniikan asiantuntija</p>
+            <h1>Tekniikka toimii,<br />kun me hoidamme sen.</h1>
+            <p class="hero-text">
+              Autamme kotiin ja yrityksiin tietokoneiden, verkkojen ja ohjelmistojen
+              kanssa - selkeästi ja luotettavasti.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#palvelut">Tutustu palveluihin</a>
+              <a class="text-link" href="#yhteys">Pyydä tarjous <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Tietokoneen ja verkon kuvitus">
+            <div class="visual-card main-card">
+              <div class="card-top">
+                <span class="status-dot"></span>
+                <span>Järjestelmä kunnossa</span>
+              </div>
+              <div class="monitor">
+                <div class="monitor-screen">
+                  <div class="screen-line line-short"></div>
+                  <div class="screen-line"></div>
+                  <div class="screen-line"></div>
+                  <div class="screen-chart">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="monitor-base"></div>
+              </div>
+            </div>
+            <div class="visual-card mini-card">
+              <div class="shield" aria-hidden="true">✓</div>
+              <div>
+                <strong>Turvallinen</strong>
+                <span>Suojattu käyttö</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="palvelut" class="services">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Mitä teemme</p>
+            <h2>Apua koko tietotekniikkaan</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-icon icon-desktop" aria-hidden="true">
+                <span></span>
+              </div>
+              <h3>Tietokonepalvelut</h3>
+              <p>Asennukset, huollot, ongelmatilanteet ja laitteiden hankinta.</p>
+              <a href="#yhteys" aria-label="Kysy tietokonepalveluista">Kysy lisää <span>→</span></a>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon icon-network" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <h3>Verkot ja Wi-Fi</h3>
+              <p>Luotettava internet, langaton verkko ja kotiverkon suunnittelu.</p>
+              <a href="#yhteys" aria-label="Kysy verkko- ja Wi-Fi-palveluista">Kysy lisää <span>→</span></a>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon icon-shield" aria-hidden="true">
+                <span>✓</span>
+              </div>
+              <h3>Turvallisuus</h3>
+              <p>Virusturva, varmuuskopiointi ja tietoturvan perusteet.</p>
+              <a href="#yhteys" aria-label="Kysy tietoturvapalveluista">Kysy lisää <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="tietoa" class="about">
+        <div class="container about-inner">
+          <div>
+            <p class="eyebrow">Yksinkertaista palvelua</p>
+            <h2>Selkeitä ratkaisuja, ilman turhia sanoja.</h2>
+          </div>
+          <p>
+            Kerromme mitä tarvitset, miksi se auttaa ja kuinka se toteutetaan.
+            Keskitymme toimiviin ratkaisuihin ja asiakkaan tarpeisiin.
+          </p>
+        </div>
+      </section>
+
+      <section id="yhteys" class="contact">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow">Ota yhteyttä</p>
+            <h2>Tarvitsetko apua tekniseen ongelmaan?</h2>
+          </div>
+          <a class="button button-light" href="mailto:info@atkfirma.fi">Lähetä viesti</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span>AtkFirma</span>
+        </a>
+        <p>© 2026 AtkFirma</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
